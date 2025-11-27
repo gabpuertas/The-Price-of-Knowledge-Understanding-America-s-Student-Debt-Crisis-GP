@@ -1,0 +1,48 @@
+body {
+    background-color: #d6f5d6; /* pastel green */
+    font-family: 'Brush Script MT', cursive, sans-serif; /* bold cursive font */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #2f4f4f; /* dark slate gray for contrast */
+}
+
+h1, h2 {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.center-list {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+.emphasizedText {
+    font-weight: bold;
+    color: #5c8a5c; /* deeper green to emphasize */
+    text-transform: uppercase;
+}
+
+a {
+    display: inline-block;
+    margin: 10px;
+    color: #3b6e3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #2d5c2d;
+    text-decoration: underline;
+}
+
+img {
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* optional: space things out a bit */
+p, ul, ol {
+    margin-bottom: 20px;
+}
