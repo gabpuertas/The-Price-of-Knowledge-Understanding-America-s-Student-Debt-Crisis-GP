@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Price of Knowledge: Understanding America’s Student Debt Crisis</title>
+    
+    <style>
+        /* --- START OF CSS STYLES --- */
+
+        /* Color Variables based on the provided image */
+        :root {
+            --primary-blue: #3E54E5; /* Darker blue for accents/main elements */
+            --medium-blue: #6A80F5;  /* Medium blue for secondary accents */
+            --dark-text: #222222;    
+            --light-text: #666666;   
+            --off-white: #FFFFFF;    
+            --light-bg: #F8F8F8;     
+            --border-gray: #E0E0E0;  
+        }
+
+        /* Basic Setup and Typography */
+        body {
+            font-family: Georgia, serif; /* Professional font choice */
+            line-height: 1.15; /* Vertical line spacing (1.15ish) */
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+        }
+
+        /* Container for Article Content - Narrowed for Short Line Length */
+        .container {
+            max-width: 650px; /* Reduced width for short line length */
+            margin: 40px auto;
+            padding: 0 30px 20px 30px; 
+            background-color: var(--off-white);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* --- Header/Banner Section --- */
+        .header-image-container {
+            position: relative;
+            margin: 0 -30px 0 -30px; /* Extend to the container edges */
+            border-bottom: 5px solid var(--primary-blue);
+            box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-image-container img {
+            width: 100%; 
+            height: auto; 
+            display: block;
+        }
+
+        .header-title-box {
+            position: absolute; 
+            top: 0; /* Changed to top for banner headline */
+            left: 0; 
+            width: 100%; 
+            background-color: rgba(0, 0, 0, 0.6); 
+            padding: 20px 30px 10px 30px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            color: var(--off-white); 
+            font-family: Arial, sans-serif; /* Professional Heading Font */
+            font-size: 2.8em;
+            margin: 0 0 10px 0;
+            font-weight: 900;
+            line-height: 1.1;
+        }
+
+        /* Author Name BELOW Banner Headline */
+        .author-name {
+            display: block;
+            color: var(--off-white);
+            font-size: 1.1em;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        /* --- Main Content Styling --- */
+
+        main {
+            padding-top: 20px;
+        }
+
+        /* Obvious heading hierarchy */
+        main h2 {
+            color: var(--primary-blue);
+            font-family: Arial, sans-serif;
+            font-size: 1.8em;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            border-left: 5px solid var(--medium-blue);
+            padding-left: 15px;
+        }
+
+        /* Short paragraphs; ragged-right text */
+        main p {
+            margin-bottom: 15px; /* Shorter vertical rhythm */
+            text-align: left; /* Left-aligned (ragged-right) text */
+            hyphens: auto; /* Helps prevent large gaps in ragged-right text */
+        }
+        
+        /* Eliminate paragraph indentation */
+        main p:first-of-type {
+            text-indent: 0;
+        }
+
+        /* Styling for Blockquotes (Pull Quotes) */
+        blockquote {
+            background-color: #F8F9FE;
+            border-left: 5px solid var(--primary-blue);
+            margin: 25px 0;
+            padding: 18px 25px;
+            font-style: italic;
+            color: var(--dark-text);
+            font-size: 1.1em;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- Data Visualization Styling --- */
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+            padding: 10px 0;
+            background-color: var(--light-bg); 
+            border: 1px solid var(--border-gray);
+            border-radius: 4px;
+        }
+
+        .image-container img {
+            max-width: 90%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+
+        /* Talking titles and hyperlinked sources */
+        .caption {
+            font-size: 0.9em;
+            color: var(--light-text);
+            margin-top: 5px;
+            padding: 0 10px 10px 10px;
+            text-align: left;
+        }
+
+        .caption strong {
+            color: var(--dark-text);
+            display: block; /* Ensures the talking title stands out */
+            margin-bottom: 5px;
+        }
+        
+        .caption a {
+            color: var(--medium-blue);
+            text-decoration: none;
+            font-size: 0.8em;
+        }
+        
+        .caption a:hover {
+            text-decoration: underline;
+        }
+        
+        /* --- Author Bio and Endnotes --- */
+        .author-bio {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 50px;
+            padding: 20px;
+            border: 1px solid var(--border-gray);
+            border-radius: 8px;
+            background-color: var(--light-bg);
+        }
+
+        .author-bio img {
+            width: 100px; /* Slightly smaller image */
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%; 
+            border: 3px solid var(--medium-blue);
+            flex-shrink: 0; 
+        }
+
+        .author-info h3 {
+            color: var(--primary-blue);
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 1.4em;
+            font-family: Arial, sans-serif;
+        }
+        
+        .author-info a {
+            font-size: 0.9em;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .endnotes {
+            margin-top: 40px;
+        }
+
+        .endnotes h2 {
+            font-size: 1.4em;
+        }
+
+        .endnotes ol {
+            padding-left: 20px;
+            font-size: 0.85em;
+            color: var(--light-text);
+            line-height: 1.3;
+        }
+        
+        .endnotes li {
+            margin-bottom: 8px;
+            text-align: left; /* Ensure citations are ragged-right */
+        }
+        
+        /* Footer/AI Statement Styling */
+        .ai-statement {
+            font-size: 0.7em;
+            color: #999999;
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 10px;
+            border-top: 1px dashed var(--border-gray);
+        }
+
+        /* --- END OF CSS STYLES --- */
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="header-image-container">
+            <img src="images/BYU CAMPUS.png" alt="Image of BYU Campus">
+          
+            <div class="header-title-box">
+                <h1>The Price of Knowledge: Understanding America’s Student Debt Crisis</h1>
+                <span class="author-name">By Gabriella Puertas</span> </div>
+        </header>
+
+        <main>
+            <h2>Introduction: An Increasing Weight</h2>
+            <p>American college education has traditionally been the key to opportunity—a path to economic security and mobility. For many Americans, that key now bears a heavy price tag in the form of debt.</p>
+            <p>The average borrower today carries about **$39,000 in debt**, and Americans collectively owe over **$1.75 trillion** in student loans.¹ That figure surpasses all American credit card debt, making student loans the second-largest category of consumer debt after mortgages.</p>
+            <p>While these statistics are staggering, the story of how student debt reached such high levels is much more complex than one number can signal. The crisis is a result of decades of policy shifts, rapidly increasing tuition, and intense social pressure to attend college—often without fully understanding the long-term cost.</p>
+            <p>Imagine a new graduate entering the workforce with **$60,000 in debt**, making **$50,000** a year to start, and spending money on rent, food, utilities, health insurance, and transportation. For many, loan repayment becomes a decades-long albatross that hangs over nearly every financial decision.</p>
+
+            <h2>A Brief History: Opportunity to Obstacle</h2>
+            <p>College wasn't always so expensive and cash-hungry. During the middle of the 20th century, a series of federal initiatives made higher education available to a wide populace at a reasonable price. The **1944 GI Bill** allowed millions of returning veterans to attend college almost for free.² The **1958 National Defense Education Act** emphasized science and math training, and the **1965 Higher Education Act** expanded federal funding to colleges and provided grants and low-interest loans to students.³</p>
+            <p>These initiatives enabled middle-class Americans to attend college affordably. State subsidies covered most of the cost of state universities, making college a viable investment with reliable long-term economic returns.</p>
+            <p>From the **1980s**, however, state and federal governments began to scale down funding appropriations to higher education. With less public money, universities transferred the burden of cost directly to students.</p>
+            <p>The outcome? A steep and steady rise in tuition. Tuition has increased around **1,200% over the last 40 years**, while total consumer costs have increased only by 228%!⁴ College operating deficits caused tuition to increase year after year, transforming an originally inexpensive undertaking into an enormous long-term cost.</p>
+
+            <h2>The Rise of College Expenses</h2>
+            <p>The figures clearly show how drastically college costs have escalated. In the **1980s**, attending a public four-year college cost under **$4,000 per year** (adjusted for inflation). Today, the cost for a public four-year college is often **over $23,000** at most institutions. Tuition hikes have far outpaced income growth, leaving students and families reliant on borrowing to make up the difference.</p>
+            <p>Added to room and board, books, and fees, the actual price of a college degree is now at a level that few young adults can afford without debt.</p>
+            
+            <div class="image-container">
+                <img src="images/ASSIGNMENT VIZ.png" alt="Bar chart showing the growth of U.S. student loan debt from 0.77 trillion in 2006-2009 to 1.78 trillion in 2020-2025.">
+                <p class="caption">
+                    <strong>Figure 1: U.S. Student Debt Has More Than Doubled Since the 2008 Recession.</strong>
+                    Growth of U.S. Student Loan Debt Over Time. 
+                    <a href="#endnote-4">Source: U.S. Bureau of Labor Statistics.</a>
+                </p>
+            </div>
+
+            <p>With the price of a four-year degree skyrocketing, why do young Americans continue to pursue advanced education? American culture continues to support the idea that a college education is the ultimate promise of success. High school graduates often feel encouraged—or obligated—to attend college immediately, with little thought to how they will pay for it. Most assume that "college pays for itself" through higher lifetime earnings.</p>
+            <p>But life seldom turns out as planned. NerdWallet reported that the average first-year salary for recent U.S. college graduates is roughly **$55,000**⁵, but numerous students graduate owing more than **$100,000**. Loan repayment is a decades-long financial strain, often causing delays in major life milestones like home ownership, marriage, and/or having children.</p>
+            <p>The problem is also compounded by the variety of loans available. Federal loans may offer income-based payment plans, but private loans, which are typically undertaken to cover tuition gaps, rarely offer such flexibility. As a result, many graduates struggle to make monthly payments even with stable employment.</p>
+            
+            <blockquote>
+                "The average borrower now spends more than 20 years paying off student loans—longer than it takes to receive a degree in the first place."
+            </blockquote>
+
+            <h2>Who Is Most Affected?</h2>
+            <p>Though student debt affects every borrower, some groups are disproportionately affected.</p>
+            <p>According to an article from the American Association of University Women (AAUW), **women** are responsible for nearly **two-thirds of all student debt**. This is due to women having higher enrollment levels in colleges and generally lower post-graduate salaries.⁶ The Brookings Institution reported that **minority students**, and particularly **Black graduates**, are more likely to take out loans and repay them at a slower pace due to wage disparities and limited generational wealth.⁷ **First-generation college students** often lack access to financial advice or parental resources, so they rely more heavily on loans.</p>
+            <p>These imbalances not only weigh heavily on individuals with economic burdens but also widen existing social and economic gaps, affecting opportunities and mobility for future generations.</p>
+
+            <h2>Debt by Demographic</h2>
+            <p>A chart here could demonstrate gaps in student debt by race, gender, and first-generation status. Four years after graduating from college, **Black borrowers**, for example, are about **$25,000 more in debt** than White borrowers, exposing structural inequalities.⁸ Such graphs illustrate how the student debt crisis is linked to broader social issues and persists over generations.</p>
+
+            <h2>The Broader Economic Impact</h2>
+            <p>The effects of the student loan crisis run far deeper than the individual borrower, extending into the economy in general. Economists Jaison Abel and Richard Deitz have found that over-extended debt **slics consumer purchasing power** and **suppresses homeownership** among younger people.⁹</p>
+            <p>Restricted borrowers struggling with loan repayment have compressed household incomes, which slows growth in the retail, housing, and support industries. Employers also see ripple effects. Employees with high debt are less likely to take career risks, request additional training, or relocate for higher-paying jobs, which hinders labor mobility and innovation in the long term. Student debt is both a personal financial issue and a national economic problem.</p>
+
+            <h2>Understanding Repayment: What Borrowers Face</h2>
+            <p>For most students, loan repayment is a long and complex process. Federal repayment plans range from the Standard 10-Year Plan to **Income-Driven Repayment (IDR)** plans, which adjust monthly payments based on income. While IDR can ease immediate financial strain, it often extends repayment to **20 or 25 years**, resulting in more interest paid over time.</p>
+            
+            <div class="image-container">
+                <img src="images/CYCLE.png" alt="Flowchart showing the steps of federal student loan repayment: Graduation, Choose Repayment Plan (Standard 10-Year Plan), Income-Driven Repayment, Interest Accumulates (PSLF), Possible Forgiveness (IDR Forgiveness).">
+                <p class="caption">
+                    <strong>Figure 2: The Federal Student Loan Repayment Process and Pathways.</strong>
+                    Flowchart showing the steps of federal student loan repayment.
+                    <a href="#endnote-1">Source: U.S. Department of Education.</a>
+                </p>
+            </div>
+
+            <p>Borrowers are also limited in their ability to consolidate multiple private and federal debts into one loan, limiting financial flexibility.</p>
+            <p>Programs like **Public Service Loan Forgiveness (PSLF)** offer debt relief for borrowers in qualifying public or nonprofit fields. Yet, because of strict qualifications and administrative errors, historically only a tiny percentage of applicants have been approved for forgiveness.</p>
+            <p>Recent federal reforms have tried to streamline repayment and cap interest accumulation, yet change comes slowly. Borrowers continue to have multi-decade responsibilities that profoundly affect life decisions.</p>
+            
+            <p><strong>Number Translation:</strong> To place the magnitude of American student debt in context: **$1.75 trillion is $1,750,000,000,000**—roughly the GDP of Canada. Thus, student loan debt is not just a personal economic concern but a national economic force that competes with the economies of the world's largest countries.</p>
+
+            <h2>Moving Toward Solutions</h2>
+            <p>While this article is not arguing for specific policy, several solutions have been proposed by experts and policymakers:</p>
+            <ul>
+                <li>**Greater Public Investment:** Increased state and federal investment would reduce reliance on loans to cover tuition costs.</li>
+                <li>**Education in Financial Literacy:** Educational programs instructing students about how loans, interest, and repayment arrangements work can discourage long-term debt traps. There has been a significant increase in the number of states requiring financial literacy for high school graduation in the past few years.</li>
+                <li>**Streamlined Repayment and Forgiveness:** Simplified systems can deter borrowers from default and reduce administrative errors that prevent qualified applicants from receiving forgiveness.</li>
+                <li>**New Models:** Some states and universities are trying out new models, such as income-share agreements or percentage-based tuition-free community college programs tied to future earnings. While it is hard to scale up these innovations to a national level, they do indicate a recognition that the current system is not sustainable.</li>
+            </ul>
+
+            <h2>Conclusion: The True Cost of Education</h2>
+            <p>The student debt crisis is a paradox: college, once the driver of opportunity, has become the source of long-term financial strain. Prices continue to rise, wages lag behind, and repayment systems are cumbersome, creating hurdles that persist for much longer than the duration of the degree itself.</p>
+            <p>Students, families, and lawmakers need to understand the history, scope, and definition of this crisis to effectively address it. If structural changes are not made, the cliché "college pays off" will ring true for a few—but not many.</p>
+        
+            <div class="author-bio">
+                <img src="images/Authorme.jpeg" alt="Portrait of Gabriella Puertas">
+                <div class="author-info">
+                    <h3>Author Bio</h3>
+                    <p>Gabriella Puertas is a sophomore at Brigham Young University studying business with plans to pursue a career in information systems. She is passionate about combining technology and problem-solving to create meaningful and efficient solutions in the business world. Beyond academics, Gabriella enjoys playing volleyball, reading, and writing. She finds inspiration in books and poetry that spark creativity and insight. Her curiosity and love for learning continue to shape her goals as she builds a foundation for her future career.</p>
+                    <a href="https://www.linkedin.com/in/gabriellapuertas" target="_blank">LinkedIn Profile</a> </div>
+            </div>
+
+            <hr>
+
+            <div class="endnotes">
+                <h2>Chicago 18th Endnotes</h2>
+                <ol>
+                    <li id="endnote-1">U.S. Department of Education, “Student Loan Debt Data,” U.S. Department of Education, accessed 2025.</li>
+                    <li>U.S. Department of Veterans Affairs, “History of the GI Bill,” accessed 2025.</li>
+                    <li>U.S. Department of Education, “National Defense Education Act (1958) and Higher Education Act (1965) Overview,” accessed 2025.</li>
+                    <li id="endnote-4">U.S. Bureau of Labor Statistics, “Consumer Price Index and Tuition Inflation Data,” accessed 2025.</li>
+                    <li>NerdWallet, “Average Salary for Recent College Graduates,” accessed 2025.</li>
+                    <li>American Association of University Women (AAUW), “Deeper in Debt: Women and Student Loans,” accessed 2025.</li>
+                    <li>Brookings Institution, “Black-White Disparities in Student Loan Debt,” accessed 2025.</li>
+                    <li>Brookings Institution, “Student Debt by Race and First-Generation Status,” accessed 2025.</li>
+                    <li>Jaison R. Abel and Richard Deitz, “How Student Debt Affects the Economy,” Federal Reserve Bank of New York, accessed 2025.</li>
+                    <li>Jeff Gitlen, “A Look Into the History of Student Loans,” <em>Lendedu</em>, January 4, 2023.</li>
+                    <li>Brianna McGurran, “Average Salaries of College Graduates 2023,” <em>Forbes</em>, July 28, 2022.</li>
+                    <li>Claudio Sanchez, “How the Cost of College Went from Affordable to Sky-High,” <em>NPR</em>, March 14, 2014.</li>
+                    <li>AJ+, “The Real Reason Why College Costs So Much,” YouTube video, August 30, 2020.</li>
+                    <li>Jane There, “This Year’s College Grads Think They’ll Earn Over $100,000 From Their First Job. In Reality, They’ll Make Half as Much,” <em>Fortune</em>, April 27, 2022.</li>
+                </ol>
+            </div>
+
+        </main>
+    </div>
+
+    <div class="ai-statement">
+        <p>This content was assisted by an AI model to structure and format the provided text, biography, and citation list into a complete HTML document that aligns with specific design principles. The core ideas and research statistics remain the work of the human author.</p>
+    </div>
+
+</body>
+</html>
